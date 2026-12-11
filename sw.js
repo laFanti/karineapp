@@ -1,6 +1,6 @@
 /* Push apenas: nenhum dado privado ou resposta da API é colocado em cache. */
 const appURL = new URL(self.registration.scope);
-const iconURL = new URL('icons/icon-192.png', appURL).href;
+const iconURL = new URL('icons/icon-192.png?v=rounded-1', appURL).href;
 self.addEventListener('install', (event) => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', (event) => event.waitUntil(self.clients.claim()));
 
